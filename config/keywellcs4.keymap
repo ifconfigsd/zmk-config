@@ -569,7 +569,7 @@
                 then this role elswere.
             */
 
-            bindings = <&kp LA(KP_NUMBER_0)>;
+            bindings = <&kp KP_NUMBER_8>;
             key-positions = <28 29>;
             timeout-ms = <170>;
             layers = <1>;
@@ -1435,7 +1435,7 @@
 
         Test-UA-Mac-non-fits {
             bindings = <
-&none      &kp O   &none   &none   &kp KP_NUMBER_2  &kp KP_NUMBER_0  &none   &kp KP_NUMBER_4  &none            &kp LSHFT
+&none      &kp O   &none   &none   &kp KP_NUMBER_2  &kp KP_NUMBER_0  &none   &kp KP_NUMBER_4  &kp KP_NUMBER_7  &kp LSHFT
 &kp LSHFT  &none   &none   &none   &none            &none            &none   &none            &kp KP_NUMBER_3  &kp KP_NUMBER_5  &none
 &none      &none   &none   &none   &none            &kp M            &none   &none            &none            &none
            &trans  &trans  &trans  &trans           &trans           &trans  &trans           &trans           &trans           &trans  &trans
