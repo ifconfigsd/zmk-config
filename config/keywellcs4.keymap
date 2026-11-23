@@ -687,7 +687,7 @@
 
         //-------------------------------------------    For OS in UA-Colemak    -------------------------------------------
         /*       UA_COLEMAK_SC {
-            bindings = <&kp KP_NUMBER_1>;
+            bindings = <&kp O>;
             key-positions = <1 2>;
             timeout-ms = <190>;
         };
@@ -717,7 +717,7 @@
         };
 
         UA_COLEMAK_Miaki_ZNAK {
-            bindings = <&kp KP_NUMBER_6>;
+            bindings = <&kp M>;
             key-positions = <18 27>;
             timeout-ms = <190>;
         };
