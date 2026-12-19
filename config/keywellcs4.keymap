@@ -1380,7 +1380,7 @@
 &none  &none              &none              &none          &none          &none  &kp LS(LG(LC(F20)))  &none              &none        &none
 &none  &kp LS(LG(GRAVE))  &kp LS(LG(GRAVE))  &kp LG(GRAVE)  &kp LG(GRAVE)  &none  &kp LG(LA(LS(F20)))  &kp LS(LG(GRAVE))  &kp LC(F11)  &kp LC(LS(F11))  &kp LG(GRAVE)
 &none  &none              &none              &none          &none          &none  &kp LA(LG(F20))      &none              &none        &none
-       &none              &none              &none          &none          &none  &none                &none              &none        &none            &kp LA(LC(LG(F20)))  &none
+       &none              &none              &none          &none          &none  &none                &none              &none        &none            &kp LA(F20)    &none
             >;
         };
 
