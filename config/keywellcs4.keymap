@@ -1350,9 +1350,9 @@
         NAV-Apple-WorkSpaceApps {
             bindings = <
 &none  &none  &none  &none  &none  &none  &none  &none        &none  &none
-&none  &none  &none  &none  &none  &none  &none  &kp LS(F20)  &none  &none  &kp LA(LG(K))
+&none  &none  &none  &none  &none  &none  &none  &kp LS(F20)  &none  &none  &kp LA(LG(F20))
 &none  &none  &none  &none  &none  &none  &none  &none        &none  &none
-       &none  &none  &none  &none  &none  &none  &none        &none  &none  &none          &none
+       &none  &none  &none  &none  &none  &none  &none        &none  &none  &none            &none
             >;
         };
 
